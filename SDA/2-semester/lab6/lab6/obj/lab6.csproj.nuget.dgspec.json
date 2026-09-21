@@ -1,20 +1,24 @@
 {
   "format": 1,
   "restore": {
-    "D:\\ficelab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj": {}
+    "E:\\FACE-Lab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj": {}
   },
   "projects": {
-    "D:\\ficelab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj": {
+    "E:\\FACE-Lab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\ficelab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj",
+        "projectUniqueName": "E:\\FACE-Lab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj",
         "projectName": "lab6",
-        "projectPath": "D:\\ficelab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj",
-        "packagesPath": "C:\\Users\\casha\\.nuget\\packages\\",
-        "outputPath": "D:\\ficelab\\SDA\\2-semester\\lab6\\lab6\\obj\\",
+        "projectPath": "E:\\FACE-Lab\\SDA\\2-semester\\lab6\\lab6\\lab6.csproj",
+        "packagesPath": "C:\\Users\\user\\.nuget\\packages\\",
+        "outputPath": "E:\\FACE-Lab\\SDA\\2-semester\\lab6\\lab6\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\casha\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\user\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
@@ -25,7 +29,8 @@
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
-          "net8.0-windows7.0": {
+          "net8.0-windows": {
+            "framework": "net8.0-windows7.0",
             "targetAlias": "net8.0-windows",
             "projectReferences": {}
           }
@@ -40,10 +45,11 @@
           "auditLevel": "low",
           "auditMode": "direct"
         },
-        "SdkAnalysisLevel": "9.0.300"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
-        "net8.0-windows7.0": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
           "targetAlias": "net8.0-windows",
           "imports": [
             "net461",
@@ -56,6 +62,24 @@
           ],
           "assetTargetFallback": true,
           "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[8.0.27, 8.0.27]"
+            }
+          ],
           "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
@@ -64,7 +88,7 @@
               "privateAssets": "none"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.310/PortableRuntimeIdentifierGraph.json"
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json"
         }
       }
     }
